@@ -1,0 +1,103 @@
+.footer {
+    background: linear-gradient(to top, #a15c0f 0%, #3b2205 100%);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    
+    /* Hide scrollbar for Firefox */
+    scrollbar-width: none;
+
+    /* Optional: smooth scrolling */
+    scroll-behavior: smooth;
+
+}
+
+body {
+    overflow-x: hidden;
+}
+
+/* .language {
+    position: fixed;
+    top: 50%;
+    right: 0;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border: none;
+    outline: none;
+    padding-left: 16px;
+    padding-right: 8px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    border-top-left-radius: 8%;
+    border-bottom-left-radius: 8%;
+    color: white;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+    z-index: 9;
+} */
+
+.language {
+    padding: 15px 20px 15px 20px;
+    border-radius: 100%;
+    position: fixed;
+    font-weight: 700;
+    bottom: 7%;
+    right: 3%;
+    border: 2px solid white;
+    outline: none;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    color: white;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+    z-index: 9;
+}
+
+.blur {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+}
+
+.members {
+    background: #7A4C14;
+    background: radial-gradient(circle, rgba(122, 76, 20, 1) 0%, rgba(120, 67, 14, 1) 50%, rgba(161, 92, 15, 1) 100%);
+}
+
+.members-side {
+    background: #A15C0F;
+    background: radial-gradient(circle, rgba(161, 92, 15, 1) 0%, rgba(120, 67, 14, 1) 50%, rgba(59, 34, 5, 1) 100%);
+}
+
+
+.scroll-container {
+    height: 100vh;
+    overflow-y: scroll;
+    overflow-x: hidden;
+    scroll-snap-type: y mandatory;
+
+    /* Hide scrollbar for Firefox */
+    scrollbar-width: none;
+
+    /* Optional: smooth scrolling */
+    scroll-behavior: smooth;
+}
+
+/* Hide scrollbar for Chrome, Safari, Edge */
+.scroll-container::-webkit-scrollbar {
+    display: none;
+}
+
+
+.section {
+    min-height: 100vh;
+    scroll-snap-align: start;
+}
