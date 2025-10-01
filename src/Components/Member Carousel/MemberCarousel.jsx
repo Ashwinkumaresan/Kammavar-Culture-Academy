@@ -3,13 +3,13 @@ import { motion, AnimatePresence } from "framer-motion";
 import "bootstrap/dist/css/bootstrap.min.css";
 
 const members = [
-    { sub: "Sunchar", name: "Vivekanandan Palanisamy", designation: "President", photo: "/public/m7.jpg" },
-    { sub: "Namburar", name: "A. P. M. Udayakuamr", designation: "Vice President", photo: "/public/m3.jpg" },
-    { sub: "Marthar", name: "Dr. S. Karthik", designation: "General Secretary", photo: "/public/m2.jpg" },
-    { sub: "Uppalar", name: "S. Sampathkumar", designation: "Secretary", photo: "/public/m1.jpg" },
-    { sub: "Musuunar", name: "G. Ramdass", designation: "Joint Secretary", photo: "/public/m6.jpg" },
-    { sub: "Musunnar", name: "T. MuthuKrishnan", designation: "Treasurer", photo: "/public/m4.jpg" },
-    { sub: "Gorijillar", name: "K. Boopathy", designation: "Trustee", photo: "/public/m5.jpg" },
+    { sub: "Sunchar", name: "Vivekanandan Palanisamy", designation: "President", photo: "./m7.jpg" },
+    { sub: "Namburar", name: "A. P. M. Udayakuamr", designation: "Vice President", photo: "./m3.jpg" },
+    { sub: "Marthar", name: "Dr. S. Karthik", designation: "General Secretary", photo: "./m2.jpg" },
+    { sub: "Uppalar", name: "S. Sampathkumar", designation: "Secretary", photo: "./m1.jpg" },
+    { sub: "Musuunar", name: "G. Ramdass", designation: "Joint Secretary", photo: "./m6.jpg" },
+    { sub: "Musunnar", name: "T. MuthuKrishnan", designation: "Treasurer", photo: "./m4.jpg" },
+    { sub: "Gorijillar", name: "K. Boopathy", designation: "Trustee", photo: "./m5.jpg" },
 ];
 
 export default function MemberCarousel() {
