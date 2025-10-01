@@ -82,7 +82,7 @@ body {
     height: 100vh;
     overflow-y: scroll;
     overflow-x: hidden;
-    scroll-snap-type: y;
+    scroll-snap-type: y mandatory;
 
     /* Hide scrollbar for Firefox */
     scrollbar-width: none;
@@ -99,5 +99,8 @@ body {
 
 .section {
     min-height: 100vh;
+    scroll-snap-align: start;
+}
+.section1 {
     scroll-snap-align: start;
 }

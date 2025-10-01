@@ -22,14 +22,14 @@ function App() {
     <Sidebar/>
     <Routes>
       <Route path='/' element={<Home/>}/>
-      <Route path='/service' element={<Service/>} />
-      <Route path='/temple' element={<Temple/>} />
-      <Route path='/membership' element={<Membership/>} />
-      <Route path='/gallery' element={<Gallery/>}/>
-      <Route path='/magazine' element={<Magazine/>}/>
-      <Route path='/review' element={<Review/>}/>
+      <Route path='/service' element={[<Service/>,<Footer/>]} />
+      <Route path='/temple' element={[<Temple/>,<Footer/>]} />
+      <Route path='/membership' element={[<Membership/>,<Footer/>]} />
+      <Route path='/gallery' element={[<Gallery/>,<Footer/>]}/>
+      <Route path='/magazine' element={[<Magazine/>,<Footer/>]}/>
+      <Route path='/review' element={[<Review/>,<Footer/>]}/>
     </Routes>
-    <Footer/>
+
     </HashRouter>
     </>
   )
